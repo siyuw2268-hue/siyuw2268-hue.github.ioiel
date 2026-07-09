@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>风格一：极简画廊风</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #fafafa; color: #222; }
+
+  /* 导航 */
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 28px 60px; position: fixed; top: 0; width: 100%; z-index: 100; background: rgba(250,250,250,0.92); backdrop-filter: blur(12px); }
+  nav .logo { font-size: 22px; font-weight: 300; letter-spacing: 4px; }
+  nav .links { display: flex; gap: 40px; list-style: none; }
+  nav .links a { text-decoration: none; color: #888; font-size: 13px; letter-spacing: 2px; transition: color 0.3s; }
+  nav .links a:hover { color: #222; }
+
+  /* 英雄区 */
+  .hero { margin-top: 100px; padding: 60px 60px 40px; }
+  .hero h1 { font-size: 56px; font-weight: 200; letter-spacing: 6px; line-height: 1.2; }
+  .hero p  { font-size: 16px; color: #999; margin-top: 20px; font-weight: 300; letter-spacing: 1px; }
+
+  /* 画廊 */
+  .gallery { columns: 3; column-gap: 24px; padding: 0 60px 80px; }
+  .gallery .item { break-inside: avoid; margin-bottom: 24px; }
+  .gallery .item img { width: 100%; display: block; border-radius: 2px; transition: transform 0.4s, box-shadow 0.4s; cursor: pointer; }
+  .gallery .item img:hover { transform: scale(1.015); box-shadow: 0 20px 60px rgba(0,0,0,0.12); }
+
+  /* 页脚 */
+  footer { text-align: center; padding: 40px; color: #ccc; font-size: 12px; letter-spacing: 2px; border-top: 1px solid #eee; }
+
+  @media (max-width: 768px) {
+    nav { padding: 20px 24px; }
+    nav .links { gap: 20px; }
+    .hero { padding: 40px 24px; margin-top: 80px; }
+    .hero h1 { font-size: 32px; letter-spacing: 3px; }
+    .gallery { columns: 2; padding: 0 24px 60px; column-gap: 12px; }
+    .gallery .item { margin-bottom: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">YOUR NAME</div>
+  <ul class="links">
+    <li><a href="#">作品</a></li>
+    <li><a href="#">关于</a></li>
+    <li><a href="#">联系</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <h1>用镜头<br>捕捉光的形状</h1>
+  <p>PORTFOLIO &nbsp;/&nbsp; 2024 – 2025</p>
+</div>
+
+<div class="gallery">
+  <div class="item"><img src="https://picsum.photos/seed/p1/800/1000" alt=""></div>
+  <div class="item"><img src="https://picsum.photos/seed/p2/800/600"  alt=""></div>
+  <div class="item"><img src="https://picsum.photos/seed/p3/800/1200" alt=""></div>
+  <div class="item"><img src="https://picsum.photos/seed/p4/800/700"  alt=""></div>
+  <div class="item"><img src="https://picsum.photos/seed/p5/800/900"  alt=""></div>
+  <div class="item"><img src="https://picsum.photos/seed/p6/800/650"  alt=""></div>
+  <div class="item"><img src="https://picsum.photos/seed/p7/800/1100" alt=""></div>
+  <div class="item"><img src="https://picsum.photos/seed/p8/800/750"  alt=""></div>
+  <div class="item"><img src="https://picsum.photos/seed/p9/800/550"  alt=""></div>
+</div>
+
+<footer>© 2025 YOUR NAME. ALL RIGHTS RESERVED.</footer>
+
+</body>
+</html>
